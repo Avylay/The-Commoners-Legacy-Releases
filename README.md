@@ -6,11 +6,11 @@ The same project, development history, roadmap and public QA releases continue u
 
 > **“You are born a commoner. What you become is entirely your decision.”**
 
-The Commoner's Legacy is an independently developed medieval economic simulation and third-person RPG centered on freedom of choice, agriculture, commerce, social progression and the ambition of a living kingdom shaped by independent citizens, political authority, military service and generational legacy.
+The Commoner's Legacy is an independently developed medieval sandbox RPG and living kingdom simulation centered on freedom of choice, agriculture, commerce, social progression and the ambition of a living kingdom shaped by independent citizens, political authority, military service and generational legacy.
 
 ## Download & play
 
-**[⬇ Download The Commoner's Legacy v0.4.3-qa.3 for Windows](https://github.com/Avylay/Crown-Copper-Releases/releases/download/v0.4.3-qa.3/v0.4.3-qa.3.rar)**
+**[⬇ Download The Commoner's Legacy v0.4.3-qa.3 for Windows](https://github.com/Avylay/The-Commoners-Legacy-Releases/releases/download/v0.4.3-qa.3/v0.4.3-qa.3.rar)**
 
 | Currently published build | Details |
 | --- | --- |
@@ -20,9 +20,9 @@ The Commoner's Legacy is an independently developed medieval economic simulation
 | Archive | RAR, approximately 138.48 MB |
 | Published | December 24, 2026 |
 
-[Release page](https://github.com/Avylay/Crown-Copper-Releases/releases/tag/v0.4.3-qa.3) · [All releases](https://github.com/Avylay/Crown-Copper-Releases/releases) · [Changelog](CHANGELOG.md) · [Latest development log](devlogs/2026-12-26.md) · [Development roadmap](ROADMAP.md)
+[Release page](https://github.com/Avylay/The-Commoners-Legacy-Releases/releases/tag/v0.4.3-qa.3) · [All releases](https://github.com/Avylay/The-Commoners-Legacy-Releases/releases) · [Changelog](CHANGELOG.md) · [Latest development log](devlogs/2026-12-27.md) · [Development roadmap](ROADMAP.md)
 
-Previous builds for regression testing: [v0.4.3-qa.2 — Bringing Ashwick to Life](https://github.com/Avylay/Crown-Copper-Releases/releases/tag/v0.4.3-qa.2) · [v0.4.3-qa.1](https://github.com/Avylay/Crown-Copper-Releases/releases/tag/v0.4.3-qa.1).
+Previous builds for regression testing: [v0.4.3-qa.2 — Bringing Ashwick to Life](https://github.com/Avylay/The-Commoners-Legacy-Releases/releases/tag/v0.4.3-qa.2) · [v0.4.3-qa.1](https://github.com/Avylay/The-Commoners-Legacy-Releases/releases/tag/v0.4.3-qa.1).
 
 ### Installation
 
@@ -100,7 +100,7 @@ Help shape the game by sharing bugs, balancing concerns and suggestions through 
 
 ## Development direction
 
-The original v0.4 — A Living Kingdom milestone has reached internal developer acceptance. Development has moved into **v0.4.4 — The King's Justice**, with two of eight phases accepted. The current assignment is KJ-03 — Offenses, Witnesses & Evidence, following project recovery and regression verification. Community QA remains open for v0.4.3-qa.3.
+The original v0.4 — A Living Kingdom milestone has reached internal developer acceptance. Development has moved into **v0.4.4 — The King's Justice**, with seven of eight phases accepted (87.5% by phase count). KJ-08 — Integration & Stabilization is in progress; final acceptance and standalone verification are still pending. Community QA remains open for v0.4.3-qa.3.
 
 ### The future of The Commoner's Legacy
 
@@ -111,11 +111,13 @@ The original v0.4 — A Living Kingdom milestone has reached internal developer 
 - **Justice and criminal progression:** faction-specific reputation, legal consequences and alternative careers.
 - **Living Menu System:** a real-time menu reflecting the player's character and circumstances, with seamless Continue where safe.
 - **Dynasty and legacy:** family, inheritance, succession and generational progression.
-- **Optional multiplayer:** planned after the singleplayer foundations are sufficiently stable.
+- **Dynamic perspective:** planned first-person gameplay with a visible character body and close, eye-level, left/right over-the-shoulder third-person gameplay.
+- **Adaptive time and living world:** configurable pacing, a 365-day calendar, controlled singleplayer advancement, and ordinary gameplay interfaces that do not automatically pause the world.
+- **Optional multiplayer:** offline standalone singleplayer remains supported in the design; private hosting, community dedicated servers and potential official servers are planned, subject to technical readiness. Singleplayer remains the immediate priority.
 
 These are development objectives, not features currently available in QA.3 or promises of release dates. Planned command sizes, implementation stages and release assignments remain subject to balancing, performance and technical acceptance.
 
-Read the [updated master development roadmap](ROADMAP.md) and the [Christmas community devlog — A Kingdom That Lives Without You](devlogs/2026-12-25.md) for the expanded vision.
+Read the [updated master development roadmap](ROADMAP.md) and the [December 27 community devlog — A Kingdom Without Limits](devlogs/2026-12-27.md) for the expanded vision. Earlier [Christmas development announcement](devlogs/2026-12-25.md) and [official rebranding announcement](devlogs/2026-12-26.md) remain available.
 
 See [community contribution guidelines](CONTRIBUTING.md), [release continuity](docs/RELEASES.md) and [licensing and branding notes](docs/LICENSING.md).
 

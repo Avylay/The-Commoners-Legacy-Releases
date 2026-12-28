@@ -4,6 +4,7 @@
 
 **Design baseline:** December 25, 2026  
 **Branding revision:** December 26, 2026  
+**Design and progress update:** December 27, 2026  
 **Revision:** Integrated Unity, Blender and Animation roadmap — developer-approved for publication  
 **Current stage:** Pre-alpha  
 **Release target:** v1.0 — The Commoner's Legacy (date not announced)
@@ -22,6 +23,7 @@
 - [Survival and Commoner Life System](#8-survival--commoner-life-system-scls)
 - [Multiplayer-Ready Architecture](#9-multiplayer-ready-architecture-mra)
 - [Living Menu and presentation](#10-living-menu-and-presentation)
+- [December 27 approved design integration](#10a-december-27-approved-design-integration)
 - [Technical acceptance and community QA](#11-technical-acceptance-and-community-qa)
 - [Open design dependencies and immediate next work](#12-open-design-dependencies-and-immediate-next-work)
 - [Source and publication record](#13-source-and-publication-record)
@@ -46,13 +48,13 @@ The goal for v1.0 is a coherent, stable, playable kingdom rather than a collecti
 | v0.4.1 — The Criminal Underworld | Implemented; regression testing continues |
 | v0.4.2 — Actions & Consequences | Implemented; regression testing continues |
 | v0.4.3 — Crime, Consequences & Combat | Accepted milestone; community QA open |
-| Current known public build | [v0.4.3-qa.3 — The Daily Lives of Ashwick](https://github.com/Avylay/Crown-Copper-Releases/releases/tag/v0.4.3-qa.3) |
-| v0.4.4 — The King's Justice | KJ-01 and KJ-02 historically accepted; KJ-03 prepared, not yet installed in recovered baseline |
+| Current known public build | [v0.4.3-qa.3 — The Daily Lives of Ashwick](https://github.com/Avylay/The-Commoners-Legacy-Releases/releases/tag/v0.4.3-qa.3) |
+| v0.4.4 — The King's Justice | KJ-01–07 developer accepted; 7/8 (87.5% by phase count); KJ-08 integration and stabilization in progress |
 | Phase 8.1 / Living Menu | Deferred; foundation reported installed, full implementation not accepted |
 
 Historical developer evidence: Phase 7C 24/24, 7D 31/31, 7E 31/31, 7F 48/48 and eight regression suites, Phase 8 30/30; KJ-01 and KJ-02 each 24/24. These are separate historical check groups, not a current live audit or a total project completion measure. The latest public build is not evidence of passing community QA.
 
-**Immediate priority:** protect the existing game, complete recovery and verify baseline functionality before installing KJ-03; then finish KJ-04–08. Preserve existing farming, five plots and exclusive monthly bidding, Copperwind Mill, combat, economy, NPC routines and saves. Audit existing character rigs, assets and clips; continue compatible commoner/guard and marketplace work as appropriate without interrupting justice. No new career implementation before this gate.
+**Immediate priority:** R-01 recovery was developer-confirmed complete December 26; Foundation Readiness 84/84 remains accepted. Complete KJ-08 integration and stabilization, verify compilation and regressions, then establish the stable baseline before controlled technical rebranding RB-01–06. No final KJ-08 or new standalone build acceptance is claimed. Preserve existing farming, five plots and exclusive monthly bidding, Copperwind Mill, combat, economy, NPC routines and saves. Audit existing character rigs, assets and clips; continue compatible commoner/guard and marketplace work as appropriate without interrupting justice. No new career implementation before this gate.
 
 ## 3. Integrated version roadmap
 
@@ -60,7 +62,7 @@ Version anchors are retained from the existing public roadmap. Gate labels C0–
 
 | Version / gate | Unity gameplay and systems | Blender assets | Animation | Delivery evidence |
 |---|---|---|---|---|
-| v0.4.4 — The King's Justice (C0) | Recovery; KJ-03–08; audit MRA-01 | Audit guard/civic props, existing scene and rigs; deliver only required justice kit | Existing movement/combat/audio regression; warning, surrender, escort as KJ requires | Verified backup, compile, navigation, save/load, standalone regression; justice acceptance |
+| v0.4.4 — The King's Justice (C0) | R-01 complete; KJ-01–07 accepted; KJ-08 active; read-only MRA-01 audit as appropriate | Audit guard/civic props, existing scene and rigs; deliver only required justice kit | Existing movement/combat/audio regression; warning, surrender, escort as KJ requires | Verified backup, compile, navigation, save/load, standalone regression; justice acceptance |
 | Between justice and survival (C1) | MRA-01–06: shared authority, identity, clock, inventory, transactions and migration | Representative import, modular scale/pivot and interaction anchors | One verified rig and interaction contract | No-business save works, no duplicate transactions, existing behavior preserved; early two-client proof before C3 architecture locks, subject to feasibility |
 | v0.4.5 — Citizens of Ashwick (C2) | SCLS initial homeless survival loop; SC-01–10 foundations with minimal SC-06/07 services early; NA-01/02 foundations; AG farmhand | B1: commoner/guard, bedroll, lean-to, fire, food, containers, gathering tools, basic lodging, farm and market kit | A1: eat, drink, rest/outdoor sleep, carry, gather, build basic shelter, voluntary farm work | Earn, spend, eat/drink, rest, camp or rent, save and reload; legitimate work viable |
 | v0.4.6 — The Kingdom Refined (C2 extension) | Full personal inventory, equipment, property registry, accommodation, persistence and ownership | B1–B2: modular rooms, doors, furniture, clothing, storage | A1–A2: equip, carry/place, door, bed and storage interactions | Clear personal/business inventories; permission and migration checks |
@@ -119,10 +121,10 @@ Advanced regional/foreign trade, large-scale warfare, sovereign gameplay, dynami
 | SCLS | SC-01–SC-20 | 20 | Approved future; homeless start |
 | NA | NA-01–NA-06 | 6 | Approved direction; original provisional phases |
 | MM | MM-01–MM-09 | 9 | Approved; foundation installed, expansion deferred |
-| KJ | KJ-01–KJ-08 | 8 | 2 historically accepted; recovery gate |
+| KJ | KJ-01–KJ-08 | 8 | Seven accepted; KJ-08 active |
 | Total | | 275 | Not independent engineering tasks or percent completion |
 
-The 216 career entries + 16 MRA entries = 232; adding SC 20, NA 6, MM 9 and KJ 8 gives **275 distinct registered phase IDs across 14 registers**. The earlier 189 count is a partial historical count, not an additional register. Historical v0.4 phases, Blender A01–A10, production waves, PI proposals and legacy PWMC aliases are excluded. This is not a number of unique engineering tasks, assets or clips, nor a percentage of completion. Only KJ-01/02 have historical acceptance within this register; implementation status of earlier existing systems is tracked separately.
+The 216 career entries + 16 MRA entries = 232; adding SC 20, NA 6, MM 9 and KJ 8 gives **275 distinct registered phase IDs across 14 registers**. The earlier 189 count is a partial historical count, not an additional register. Historical v0.4 phases, Blender A01–A10, production waves, PI proposals and legacy PWMC aliases are excluded. This is not a number of unique engineering tasks, assets or clips, nor a percentage of completion. As of December 27, KJ-01–07 are developer accepted; KJ-08 remains active. The 275 count is the original reconciled register, not an updated whole-project denominator. MPD-01–12 and AT-01–12 are cross-system requirement links; DPS-01–14 are additional approved design objectives tracked separately below. No aggregate completion percentage is inferred.
 
 ### Approved rule precedence and unresolved decisions
 
@@ -130,8 +132,8 @@ The 216 career entries + 16 MRA entries = 232; adding SC 20, NA 6, MM 9 and KJ 8
 |---|---|
 | Homeless start vs generic commoner slice | SCLS approval governs: new campaigns homeless, unemployed, no residence, land or business. C2 includes outdoor sleep and buildable temporary camp BEFORE rented room/home. Legacy saves and development start remain intact. No forced profession or homeownership. Starting supplies/costs tunable. |
 | Currency conflict (verified in archive) | The earlier archive audit reports 1/10/100/1000/10000/100000 for C/B/S/LS/G/P; existing format checks expect 111111 = 1P 1G 1LS 1S 1B 1C. Handoff says 1/10/100/10000/100000/1000000; with these, 111111 = 1G 1LS 11S 1B 1C (no P). Do NOT change money, format or tests until developer resolves intended units. Account in integer copper; existing raw balances must not be scaled casually. |
-| Mineral exhaustion | FM-12 is final approved revision: January/July refresh to normal capacity exactly once per boundary, no carry-over reserve, no load/reconnect/restart/ownership refresh. Temporary depletion allowed; no permanent mineral exhaustion. Forests use biological maturation/replanting. Preserve actual 30-day calendar unless reviewed; Year1 Month1 initial availability distinct from refresh event. Calendar catch-up and ordering TBD. |
-| Offline and preview time | Singleplayer pause/menu/closed campaign cannot advance authoritative world. Multiplayer shared calendar/server rules, individual sleep does not advance entire world, authorized offline operations only. Menu preview pose is safe validated handoff, not a teleport or immunity exploit. |
+| Mineral exhaustion | FM-12 is final approved revision: January/July refresh to normal capacity exactly once per boundary, no carry-over reserve, no load/reconnect/restart/ownership refresh. Temporary depletion allowed; no permanent mineral exhaustion. Forests use biological maturation/replanting. The approved future calendar is now 365 days/year with standard month lengths and no leap day; migrate the existing clock deliberately and preserve accepted lease/economy behavior. Initial availability remains distinct from refresh events; catch-up and ordering require testing. |
+| Offline and preview time | Ordinary gameplay interfaces do not automatically pause either mode. Separate pre-Continue singleplayer Living Menu preview is non-authoritative; closing a standalone campaign stops simulation. Explicit manual pause/accessibility policy remains open. Multiplayer shared calendar/server rules; individual sleep cannot advance the world. Preview pose is a safe validated handoff, not a teleport or immunity exploit. |
 | Dynasty vs current defeat recovery | Existing rescue/health mechanics preserved until permanent death and heir system implemented/accepted. No eligible heir ends singleplayer campaign; multiplayer affects that character/player not shared world. Family/education/eligibility detailed design needed; assets and obligations may transfer, skills, offices, loyalty and jurisdiction do not automatically transfer. |
 | Rank vs authority | Current title ladder preserved: Commoner → Freeman → Citizen → Patrician → Knight → Baron → Count → Duke. NP extends with separate social status, offices, jurisdiction, property and private/public finances. Military rank != noble title; no wealth-only command rights or automatic transfer of office. |
 | Military scale | 4/20/100 and 2v2/10v10/50v50 are approved design targets; officer inclusion, active rendering, simulation budgets and battle detail unresolved. Profile progressively; use shared identity/army state. |
@@ -149,12 +151,12 @@ The currency row above is a review issue, not a proposed denomination change. Th
 |---|---|---|
 | KJ-01 | Justice Foundation | Historically accepted 24/24 |
 | KJ-02 | Faction Reputation | Historically accepted 24/24 |
-| KJ-03 | Offenses, Witnesses & Evidence | Prepared, pending installation and acceptance |
-| KJ-04 | Warrants & Wanted Status | Pending |
-| KJ-05 | Advanced Guard Response | Pending |
-| KJ-06 | Surrender & Arrest | Pending |
-| KJ-07 | Punishment & Rehabilitation | Pending |
-| KJ-08 | Integration & Stabilization | Pending |
+| KJ-03 | Offenses, Witnesses & Evidence | Developer accepted |
+| KJ-04 | Warrants & Wanted Status | Developer accepted |
+| KJ-05 | Advanced Guard Response | Developer accepted |
+| KJ-06 | Surrender & Arrest | Developer accepted |
+| KJ-07 | Punishment & Rehabilitation | Developer accepted |
+| KJ-08 | Integration & Stabilization | In progress; final acceptance pending |
 
 ### Original NPC Autonomy foundation (provisional phase titles preserved)
 
@@ -202,7 +204,7 @@ MW-01–MW-14 is the canonical military register; the eight earlier public PWMC 
 
 Use one shared economy, authority, identity, employment, property, production, logistics, justice, welfare and persistence model rather than nine competing career implementations. Coding owns validated world mutations; Blender supplies reusable geometry and presentation; Animation supplies actor presentation and interaction timing. Neither asset nor clip owns damage, money, wages, yields, time, rights or completion.
 
-Singleplayer uses local authority; later multiplayer uses the same validated command model with an authoritative host/server. Stable entity IDs, permission checks, retry-safe atomic/recoverable transactions, independent possessions, one simulation owner per entity and persistent checkpoints apply throughout. Local physical detail, regional simulation and kingdom aggregates reconcile to the same authoritative state. Menu/pause/closed singleplayer freezes the world; multiplayer uses the shared calendar, voluntary player participation and configurable offline/conflict protection. In-game authority never confers server administration.
+Singleplayer uses local authority; later multiplayer uses the same validated command model with an authoritative host/server. Stable entity IDs, permission checks, retry-safe atomic/recoverable transactions, independent possessions, one simulation owner per entity and persistent checkpoints apply throughout. Local physical detail, regional simulation and kingdom aggregates reconcile to the same authoritative state. Ordinary in-game interfaces do not automatically pause the world in either mode. The separate Living Menu preview remains non-authoritative and a closed singleplayer campaign stops simulation; manual pause/accessibility rules remain open. Multiplayer uses the shared calendar, voluntary player participation and configurable offline/conflict protection. In-game authority never confers server administration.
 
 | Shared work package | Primary deliverable | Traceability examples |
 |---|---|---|
@@ -327,7 +329,7 @@ The following exact phase titles and scopes come from the consolidated coding ro
 
 ### Military & Warfare — PWMC (14 phases)
 
-Persistent Warfare & Military Command extends the existing NPC Autonomy & Noble Command (NA) foundation, never replaces it. NPC nobles independently pursue territorial claims, succession disputes, rivalries, alliances and wars; conflicts progress through dispute, negotiation, mobilization, active conflict, settlement/treaty and recovery. Conflicts persist without player participation while authoritative gameplay advances; not every region is at war simultaneously. Recruitment notices at Town Halls, voluntary enlistment, contracts, wages, provisions and persistent soldiers with families, equipment, experience and assignments. Career: volunteer → professional soldier → Guard Sergeant (4, 2v2 drills) → Knight Captain (20, 10v10) → Knight Commander (100, 50v50) → optional nobility. Numbers are approved design targets for force size; officer inclusion and achievable active rendering remain to be resolved. Promotion depends on demonstrated service, survival, support of comrades, skills, leadership, endorsements and vacancies; NPCs compete. Sparring/mentoring, veterans training rookies, delegation through officers, patrol/security and investigation assignments; individual loyalty, refusal, dishonesty, reports and memories. Veterans may reenter civilian life; relationships survive service and succession. Military rank is not noble title. Warfare affects labor, trade, supply, migration, property, prices, public trust and dynasties; supplies are real shared resources. Layered active/regional/kingdom simulation, actual casualties and outcomes persist; no simulation while singleplayer paused/closed/menu. Multiplayer authority, voluntary player service, validated combat and conflict rules.
+Persistent Warfare & Military Command extends the existing NPC Autonomy & Noble Command (NA) foundation, never replaces it. NPC nobles independently pursue territorial claims, succession disputes, rivalries, alliances and wars; conflicts progress through dispute, negotiation, mobilization, active conflict, settlement/treaty and recovery. Conflicts persist without player participation while authoritative gameplay advances; not every region is at war simultaneously. Recruitment notices at Town Halls, voluntary enlistment, contracts, wages, provisions and persistent soldiers with families, equipment, experience and assignments. Career: volunteer → professional soldier → Guard Sergeant (4, 2v2 drills) → Knight Captain (20, 10v10) → Knight Commander (100, 50v50) → optional nobility. Numbers are approved design targets for force size; officer inclusion and achievable active rendering remain to be resolved. Promotion depends on demonstrated service, survival, support of comrades, skills, leadership, endorsements and vacancies; NPCs compete. Sparring/mentoring, veterans training rookies, delegation through officers, patrol/security and investigation assignments; individual loyalty, refusal, dishonesty, reports and memories. Veterans may reenter civilian life; relationships survive service and succession. Military rank is not noble title. Warfare affects labor, trade, supply, migration, property, prices, public trust and dynasties; supplies are real shared resources. Layered active/regional/kingdom simulation, actual casualties and outcomes persist; no authoritative simulation in the separate Living Menu preview or after a standalone campaign is closed. Ordinary gameplay interfaces do not auto-pause; explicit manual pause rules remain open. Multiplayer authority, voluntary player service, validated combat and conflict rules.
 
 | ID | Phase | Scope |
 |---|---|---|
@@ -795,11 +797,93 @@ Evaluate whether starting homeless feels immersive and fair; whether gathering, 
 | MRA-15 | Server administration, permissions and security |
 | MRA-16 | Multiplayer performance, balancing and acceptance testing |
 
-MRA-01–06 guide earlier singleplayer work; an early two-client proof is proposed before architecture is locked. Networked acceptance follows actual networking. No network stack, hosting solution, server rules or player cap has been selected. Full v0.8 integration remains conditional on stable foundations and actual testing.
+MRA-01–06 guide earlier singleplayer work; an early two-client proof is proposed before architecture is locked. Networked acceptance follows actual networking. Approved hosting direction is offline standalone, private hosted sessions, community dedicated servers and optional official kingdoms. No network stack, provider, final server defaults or player cap has been selected. Full v0.8 integration remains conditional on stable foundations and actual testing.
 
 ## 10. Living Menu and presentation
 
 The approved menu features Continue, New Game, Load Game, Multiplayer (future), Settings, Credits and Exit. The default environment is a living Ashwick marketplace; existing saves show the actual saved character, clothing/equipment and appropriate surroundings. Support campaign name, difficulty presets (Relaxed, Normal, Hard, Realistic, Custom), identity/appearance/background/attributes/traits/clothing, gameplay/graphics/audio/control/accessibility settings. Palette: copper #B87333, muted gold #C5A46D, parchment #E2D3B3, wood #292019, iron #373C40 and dark #141714. Safe bounded ambient movement may support seamless Continue from a validated safe position; unsafe saves preserve exact authoritative danger. No preview time, needs, business, crime, damage or autosave advancement. Multiplayer preview/rejoin cannot grant immunity, teleportation or duplicate characters. MM remains deferred, and physical parchment UI proposals remain outside approved production. Reuse shared marketplace models, clothing, idle/walk/turn and vendor clips rather than a second simulated world.
+
+## 10A. December 27 approved design integration
+
+**Design status:** Developer approved December 27, 2026. Implementation, technical acceptance, final balancing and release timing remain pending. This update supersedes earlier conflicting design assumptions without renumbering the original 275-entry register. The 216 career + 16 MRA entries remain unchanged. MPD and AT are cross-system requirements, not 24 additional independent engineering phases; DPS retains its 14 approved objectives. No new project-wide completion denominator is established.
+
+### Multiplayer Kingdom & Society System (MKSS) and Unified Living World
+
+- Standalone offline singleplayer remains a design requirement; private hosted sessions, community dedicated servers and optional official persistent kingdoms form the approved hybrid hosting direction. No mandatory live service, final networking technology, hosting provider or capacity has been chosen.
+- Cooperative, competitive and roleplaying settings may coexist. Configurable conflict, economy, government and offline rules; independent world-specific character identities, assets, professions, reputation and dynasties. Real-player participation is voluntary; in-game rank does not grant server administration.
+- A single authoritative calendar governs each kingdom. Multiplayer sleep affects personal energy without unilaterally skipping world time. Server policies may pause when empty, run on a schedule or continuously; final defaults remain open.
+- Normal in-game inventory, map, journal, ledger, employee, military and settings interfaces do not automatically pause gameplay in either mode. The separate Living Menu preview cannot change authoritative time, needs, money, damage or saves. Closing standalone singleplayer stops simulation. Manual pause and accessibility policy require specification.
+- Protect safe logout, independent ownership and reconnection; active combat/arrest consequences cannot be evaded by disconnecting. Authorized offline managers and bounded regencies use real resources and permissions. Preserve NPC agency, fair new-player access, economy integrity, long-running histories, migration and recovery. No promise of perpetual compatibility.
+
+| ID | Requirement | Primary traceability |
+|---|---|---|
+| MPD-01 | Hosting and server structure; standalone and hybrid operation | MRA-01/02/07/14/15 |
+| MPD-02 | Independent world-specific characters and assets | MRA-03/05/12/13 |
+| MPD-03 | Shared calendar, sleep and non-pausing interfaces | MRA-02/04/08/13, MM, AT, DPS |
+| MPD-04 | Safe/dangerous logout, reconnect and offline protection | MRA-08/13/15 |
+| MPD-05 | Voluntary player employment and verified cooperation | MRA-06/10, career employment phases |
+| MPD-06 | Joint business/property, voting and management permissions | MRA-05/06/10/11, PM, MT |
+| MPD-07 | Government, elections and regency, separate server admin | MRA-11/12/15, NP |
+| MPD-08 | Military command, refusal and player warfare | MRA-08/09/11, NA, MW |
+| MPD-09 | Configurable PvP, criminal gameplay and bounded justice | MRA-06/08/15, KJ, CR, NP |
+| MPD-10 | Families, long lives, death and succession | MRA-03/04/13, CLGTS, AT, career dynasty phases |
+| MPD-11 | NPCs fill roles, economic integrity and balancing | MRA-05/06/09/10/16, all careers |
+| MPD-12 | Administration, security, moderation, performance and recovery | MRA-13/14/15/16 |
+
+### Character Longevity & Generational Time System (CLGTS) and Adaptive Time Progression System (ATPS)
+
+The approved calendar uses exactly 365 in-game days and twelve months (31/28/31/30/31/30/31/31/30/31/30/31), without leap days. Seasons follow geography; January/July mineral refresh restores normal availability once per cycle, and forests mature biologically. World, character and activity time are distinct coordinated responsibilities. Character aging and family chronology must remain consistent. Detailed family and mortality mechanics remain to be specified.
+
+Separate configurable singleplayer and multiplayer pacing is approved. Singleplayer sleep, safe waiting and longer controlled simulation must advance real needs, money, work, resources, NPC choices, contracts and family history rather than simply change the displayed date. Critical events interrupt at their actual calendar point; provide summaries, durable checkpoints and exactly-once transaction handling. Multiplayer personal time skips are prohibited; global advancement requires authorized shared rules.
+
+Illustrative pacing profiles (not final defaults): singleplayer 15, 30, 60 or 120 real minutes per in-game day, with configurable tested limits; 30 minutes is the initial balanced candidate. Multiplayer 120 minutes/day is the initial slow-profile candidate. Progression, aging and offline behavior remain subject to balancing.
+
+| ID | Requirement | Primary traceability |
+|---|---|---|
+| AT-01 | Separate SP/MP pacing profiles | MRA-04/12 |
+| AT-02 | Configurable normal calendar progression, 365 days/year | MRA-04, FM-12, AG-07 |
+| AT-03 | SP sleep-based advancement | MRA-04, survival |
+| AT-04 | Safe short-term waiting | MRA-04/08 |
+| AT-05 | Controlled longer SP simulation | MRA-02/04/09/13 |
+| AT-06 | Interrupt on critical events | MRA-04/08/13, KJ, dynasty |
+| AT-07 | Actual autonomous economy/population advancement | MRA-06/09/10, all careers |
+| AT-08 | Family and biological aging consistency | MRA-03/04/13, CLGTS |
+| AT-09 | Advancement summaries and history | MRA-03/04/13, MM |
+| AT-10 | Calendar persistence and exactly-once transactions | MRA-04/06/13, FM-12 |
+| AT-11 | MP global time authority; no personal skip | MRA-04/12/15 |
+| AT-12 | Time balancing, performance and acceptance | MRA-16 |
+
+### Dynamic Perspective System (DPS)
+
+Approved first-person view with visible character body and close eye-relative left/right over-the-shoulder third-person view in both modes and across careers. Rebindable perspective and shoulder switches, collision/occlusion, shared authoritative reach and combat, accessible camera settings and persisted preferences. No elevated or detached free exploration camera. Physical movement or legitimate elevation is required for new sightlines; switching shoulders cannot bypass cover. Preserve movement, weapon hand, equipment, ongoing actions and work progress during transitions. Multiplayer perspective settings and validated visibility/interaction rules must protect fairness; camera alone is not security.
+
+Prototype settings (including proposed V/C bindings, right shoulder and 0.25-second transitions) are balancing candidates, not fixed launch settings. Audit and prototype before mass production, after the current justice and stable-baseline technical rebranding sequence. DPS is a core pre-1.0 design direction; no specific implementation version is assigned.
+
+| ID | Approved development objective |
+|---|---|
+| DPS-01 | Audit current camera/controller/input architecture |
+| DPS-02 | First-person camera foundations |
+| DPS-03 | Dynamic first-person / over-the-shoulder perspective switching |
+| DPS-04 | Visible first-person character body |
+| DPS-05 | Restricted eye-level dual-shoulder third-person camera |
+| DPS-06 | Obstruction, collision, physical sightlines and left/right offset handling |
+| DPS-07 | Dual-perspective combat; shared authoritative hit/aim/reach rules |
+| DPS-08 | Dual-perspective professional activities |
+| DPS-09 | Animation, rig and equipment integration |
+| DPS-10 | Non-pausing living-world interface integration |
+| DPS-11 | Rebindable perspective/shoulder controls and accessibility |
+| DPS-12 | Multiplayer perspective rules, fairness and exploit prevention |
+| DPS-13 | Persistent camera/shoulder preferences |
+| DPS-14 | Integration, performance, fence/wall/corner/transition and acceptance tests |
+
+### Coordinated delivery and acceptance
+
+- Coding owns authority, chronological simulation, camera, visibility, action validation and save migration. Preserve accepted behavior until replacements pass verification.
+- Blender maintains the existing A01–A10 workstreams and B1–B4 proposed waves: modular wardrobe, first-person body and close-view equipment, solid obstruction/collision proxies, shared props and rigs; no unnecessary asset replacements.
+- Animation retains A1–A4 proposed waves: coherent first/third-person body, contact/prop alignment, independent locomotion and combat state, shared occupation clips and safe interruptions. Shoulder switching does not mirror weapon handedness. Neither asset nor animation presentation owns gameplay state.
+- Developer acceptance covers time migration, recurring boundaries, interrupt/resume, transaction conservation, visibility and camera fairness, camera/rig integration, accessibility, regression, and real network testing when networking exists. Community QA covers pacing, immersion, usability, visual clarity and fairness. No new completion is inferred from approval.
+
+See the [December 27 public devlog](devlogs/2026-12-27.md) for the community overview.
 
 ## 11. Technical acceptance and community QA
 
@@ -860,8 +944,11 @@ Release workflow: implement → developer acceptance → standalone verification
 
 Detailed family/age/heir eligibility, population and migration, unified economy and calendar, education and proficiency, world geography, dynamic events, combat/warfare refinement and multiplayer configuration still require specification. Preserve already approved survival (SCLS), resource replenishment, dynasty death rule, authority and military targets. Do not duplicate approved registers or assume unconfirmed combat/physical UI proposals. Resolve currency denominations, exact officer inclusion, active crowd limits, resource/calendar ordering, starting supplies/prices/wages, live rig/grid/asset conventions and network defaults before implementing dependent features.
 
-- [ ] Verify project recovery, backups, scene/navigation and accepted baseline; reconcile existing source, asset and clip inventories.
-- [ ] Install and accept KJ-03 only after recovery; finish KJ-04–08.
+- [x] R-01 recovery developer-confirmed complete; retain backup and regression evidence.
+- [x] Foundation Readiness accepted (84/84); KJ-01–07 developer accepted.
+- [ ] Complete KJ-08, compilation, integrated regression and standalone verification.
+- [ ] Execute RB-01–06 controlled technical rebranding only after verified stable baseline; retain IDs, compatibility and migration evidence.
+- [ ] Audit current asset, rig and clip inventory; prototype approved perspective requirements before bulk asset/animation production.
 - [ ] Audit MRA-01 and establish dependency-safe shared foundations.
 - [ ] Deliver and accept homeless commoner playable slice before larger career expansion.
 - [ ] Align each future Unity milestone with reusable Blender and animation deliverables and distinct QA records.
@@ -870,7 +957,7 @@ Detailed family/age/heir eligibility, population and migration, unified economy 
 
 ## 13. Source and publication record
 
-This roadmap reconciles the three supplied December 25, 2026 planning documents: `CrownAndCopper_Consolidated_Master_Roadmap(1).md`, `CrownAndCopper_Integrated_Blender_Master_Roadmap(1).md`, and `CrownAndCopper_Integrated_Animation_Roadmap(1).md`. The consolidated coding source supplies exact career phase titles and scopes; Blender and Animation supply grouped delivery mappings and integration contracts. The newer explicit approved rules and canonical registers supersede earlier conflicting summaries; the original documents remain unchanged. Detailed internal source-code audit, local recovery paths and archive metadata remain in the original internal planning file rather than this public roadmap; recovery remains a prerequisite. The release scope and version/production alignment are proposed planning decisions, not new approvals. No fresh Unity/Blender/animation audit or acceptance was performed. Developer approved this consolidated roadmap for publication; the proposed release scope remains conditional on demonstrated feasibility and final release acceptance.
+This roadmap reconciles the three supplied December 25, 2026 planning documents: `CrownAndCopper_Consolidated_Master_Roadmap(1).md`, `CrownAndCopper_Integrated_Blender_Master_Roadmap(1).md`, and `CrownAndCopper_Integrated_Animation_Roadmap(1).md`. The consolidated coding source supplies exact career phase titles and scopes; Blender and Animation supply grouped delivery mappings and integration contracts. The newer explicit approved rules and canonical registers supersede earlier conflicting summaries; the original documents remain unchanged. Detailed internal source-code audit, local recovery paths and archive metadata remain in the original internal planning file rather than this public roadmap; recovery was subsequently developer-confirmed complete; ongoing regression evidence remains required. The release scope and version/production alignment are proposed planning decisions, not new approvals. No fresh Unity/Blender/animation audit or acceptance was performed. Developer approved this consolidated roadmap for publication; the proposed release scope remains conditional on demonstrated feasibility and final release acceptance.
 
 **Your fortune. Your choices. Your legacy.**
 
