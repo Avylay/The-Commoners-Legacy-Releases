@@ -8,67 +8,50 @@ The same project, development history, roadmap and public QA releases continue u
 
 The Commoner's Legacy is an independently developed medieval sandbox RPG and living kingdom simulation centered on freedom of choice, agriculture, commerce, social progression and the ambition of a living kingdom shaped by independent citizens, political authority, military service and generational legacy.
 
-## Download & play
+## Download & play — Citizens of Ashwick
 
-**[⬇ Download The Commoner's Legacy v0.4.3-qa.3 for Windows](https://github.com/Avylay/The-Commoners-Legacy-Releases/releases/download/v0.4.3-qa.3/v0.4.3-qa.3.rar)**
+**[⬇ Download The Commoner's Legacy v0.4.5-qa.1](https://github.com/Avylay/The-Commoners-Legacy-Releases/releases/download/v0.4.5-qa.1/v0.4.5-qa.1.rar)**
 
 | Currently published build | Details |
 | --- | --- |
-| Version | v0.4.3-qa.3 — The Daily Lives of Ashwick |
+| Version | v0.4.5-qa.1 — Citizens of Ashwick |
 | Release channel | Pre-alpha / Community QA |
-| Platform | Windows 64-bit |
-| Archive | RAR, approximately 138.48 MB |
-| Published | December 24, 2026 |
+| Archive | `v0.4.5-qa.1.rar` — 62.84 MB (62,838,429 bytes) |
+| Published | December 28, 2026 (US Eastern; December 29 UTC) |
+| Status | Published pre-release |
 
-[Release page](https://github.com/Avylay/The-Commoners-Legacy-Releases/releases/tag/v0.4.3-qa.3) · [All releases](https://github.com/Avylay/The-Commoners-Legacy-Releases/releases) · [Changelog](CHANGELOG.md) · [Latest development log](devlogs/2026-12-27.md) · [Development roadmap](ROADMAP.md)
+[Release page](https://github.com/Avylay/The-Commoners-Legacy-Releases/releases/tag/v0.4.5-qa.1) · [Full release notes](docs/releases/v0.4.5-qa.1.md) · [All releases](https://github.com/Avylay/The-Commoners-Legacy-Releases/releases) · [Changelog](CHANGELOG.md) · [Latest development log](devlogs/2026-12-28.md) · [Development roadmap](ROADMAP.md)
 
-Previous builds for regression testing: [v0.4.3-qa.2 — Bringing Ashwick to Life](https://github.com/Avylay/The-Commoners-Legacy-Releases/releases/tag/v0.4.3-qa.2) · [v0.4.3-qa.1](https://github.com/Avylay/The-Commoners-Legacy-Releases/releases/tag/v0.4.3-qa.1).
+**[Submit your v0.4.5-qa.1 playtest report](https://forms.gle/oRmJLt1twFpwsPGs6)**
 
 ### Installation
 
-1. Download the game archive using the link above. GitHub's automatically generated source-code archives do not contain the playable game.
-2. Extract the entire RAR archive using a compatible archive utility.
-3. Open the extracted folder and launch `C&A.exe` (or the game executable supplied with the build).
-4. Select New Game or Load Game.
+1. Download the RAR game archive, not GitHub's automatically generated source-code archives.
+2. Extract the entire archive to a separate folder.
+3. Launch the supplied game executable; keep its matching data directory and runtime files together. Unity is not required for the compiled build.
+4. Back up existing saves; use a fresh test campaign where practical. Compatibility with all older saves is not guaranteed.
 
-Keep the executable, its matching DATA folder and all accompanying runtime files together. Unity is not required to play the compiled game. Back up any important saves before testing a new build.
+### What's new since v0.4.3-qa.3
 
-## Current community QA build — v0.4.3-qa.3
+- **The King's Justice:** eight internally accepted phases covering offenses, evidence, faction reputation, warrants, guard response, surrender/arrest, punishment, rehabilitation and integration.
+- **Initial farmer employment:** all eight prototype increments accepted, including work enquiries/offers, agreements, timed objectives, wage collection, daily repeatability and persistent records.
+- **Technical rebranding:** all six controlled phases accepted; report older labels or version displays that remain.
+- **Regression and integration:** verify prior NPC schedules, farming, milling, economy, land leasing, combat, navigation and saves.
 
-**The Daily Lives of Ashwick** — December 24, 2026
+### QA.1 testing priorities
 
-| Build details | Information |
-| --- | --- |
-| Version tag | `v0.4.3-qa.3` |
-| Release channel | Pre-alpha / Community QA |
-| Platform | Windows 64-bit |
-| Archive | `v0.4.3-qa.3.rar` (approximately 138.48 MB) |
-| Status | Published pre-release |
+- Farmer dialogue/navigation, offers, working hours, objectives and contextual guidance, exact wages, repeatable daily work and save/load.
+- Justice, witnesses, reputation, warrants, guard responses and consequences where accessible.
+- Existing farming, Copperwind Mill, land leases, business economy, Tab ledger, NPC routines and combat.
+- Installation, branding and version display, navigation, collision, controls, accessibility and performance.
 
-### What's new in QA.3
+This is a prototype employment loop, not a complete labor market. Offers are manually initiated, wages do not yet deduct NPC payroll, and autonomous hiring demand, cancellation and employment-history UI remain future work. The broader survival system is upcoming. Developer acceptance is distinct from community QA; mark unavailable actions as unavailable.
 
-- Occupation-specific routines, residential destinations, breaks and leisure activities for employed citizens.
-- Morning, meal, town-visit, wandering and residential routines for unemployed citizens.
-- Morning, afternoon and overnight guard shifts, with off-duty residences.
-- NPC activity labels and routine recovery after combat and cinematic conversations.
-- Four wheat growth stages and individual collectible bundles in configured fields; partially collected harvests persist on save/load.
-- Interactive Copperwind Mill: hold E to turn or Q to reverse; a complete net turn converts six wheat into twelve bread.
-- Farming and milling script consolidation, Unity compatibility fixes and integration regression testing.
-
-Phase 7 is accepted according to developer testing (all eight automated suites and 48 final manual checks passed). Community QA is open. Economic day advancement remains manual; dedicated activity animations, separate flour production and the UI/graphics overhaul are planned.
-
-### QA.3 testing priorities
-
-- Observe citizen schedules, residential navigation, guard shifts and overnight patrols.
-- Test combat and conversations, including recovery of NPC routines and restoration of player controls.
-- Grow, harvest and collect wheat bundles; save and reload a partially collected harvest.
-- Check Copperwind production, including incomplete turns, insufficient wheat and interrupted interactions.
-- Test business finances, land leases, save/load, building collision, performance and graphics stability.
-
-See the [December 24 development log](devlogs/2026-12-24.md) and [changelog](CHANGELOG.md) for details. Report the exact build tag with every issue.
+Previous builds: [v0.4.3-qa.3 — The Daily Lives of Ashwick](https://github.com/Avylay/The-Commoners-Legacy-Releases/releases/tag/v0.4.3-qa.3) · [v0.4.3-qa.2](https://github.com/Avylay/The-Commoners-Legacy-Releases/releases/tag/v0.4.3-qa.2) · [v0.4.3-qa.1](https://github.com/Avylay/The-Commoners-Legacy-Releases/releases/tag/v0.4.3-qa.1).
 
 ## Explore Ashwick
 
+- **Working commoner prototype:** enquire about farmer work, accept assignments and earn wages within the initial employment loop; verify availability in QA.1.
 - **Business and economy:** purchase businesses, trade products, manage stock and build wealth.
 - **Agriculture and land:** grow crops, collect harvested wheat bundles, operate Copperwind Mill, compete for monthly land leases and develop your holdings.
 - **A living kingdom:** discover a growing settlement with individual NPC identities, scheduled citizen routines, rotating guard shifts and hostile bandits.
@@ -77,6 +60,8 @@ See the [December 24 development log](devlogs/2026-12-24.md) and [changelog](CHA
 The current build is an early playtest. Some mechanics and assets are incomplete or subject to change. Known areas under investigation include NPC navigation, guard patrols, vegetation, graphics resource loading and combat balance.
 
 ## Controls
+
+Previously documented controls from QA.3; report changes or conflicts in QA.1.
 
 | Action | Input |
 | --- | --- |
@@ -94,13 +79,13 @@ The current build is an early playtest. Some mechanics and assets are incomplete
 ## Community testing
 
 If you play, and want to participate in the playtest. 
-Use the [Official Player QA Form](https://forms.gle/YpqoURytXAsktKRk6).
+Use the [Official Player QA Form](https://forms.gle/oRmJLt1twFpwsPGs6).
 
 Help shape the game by sharing bugs, balancing concerns and suggestions through the Discord Forums. Include your game version, steps to reproduce, expected and actual behavior, and screenshots or logs when available.
 
 ## Development direction
 
-The original v0.4 — A Living Kingdom milestone has reached internal developer acceptance. Development has moved into **v0.4.4 — The King's Justice**, with seven of eight phases accepted (87.5% by phase count). KJ-08 — Integration & Stabilization is in progress; final acceptance and standalone verification are still pending. Community QA remains open for v0.4.3-qa.3.
+The developer has accepted **v0.4.4 — The King's Justice (8/8)**, Foundation Readiness (84/84), controlled technical rebranding (6/6) and initial farmer employment (8/8). Development is now in **v0.4.5 — Citizens of Ashwick**, with the Survival & Commoner Life System (SC-01–20) upcoming; SC-01 foundations and clock reconciliation are next. QA.1 is published for community testing, not a completed v0.4.5 milestone.
 
 ### The future of The Commoner's Legacy
 
@@ -115,9 +100,9 @@ The original v0.4 — A Living Kingdom milestone has reached internal developer 
 - **Adaptive time and living world:** configurable pacing, a 365-day calendar, controlled singleplayer advancement, and ordinary gameplay interfaces that do not automatically pause the world.
 - **Optional multiplayer:** offline standalone singleplayer remains supported in the design; private hosting, community dedicated servers and potential official servers are planned, subject to technical readiness. Singleplayer remains the immediate priority.
 
-These are development objectives, not features currently available in QA.3 or promises of release dates. Planned command sizes, implementation stages and release assignments remain subject to balancing, performance and technical acceptance.
+These are long-term development objectives, not claims that the full systems are available in QA.1 or promises of release dates. Planned command sizes, implementation stages and release assignments remain subject to balancing, performance and technical acceptance.
 
-Read the [updated master development roadmap](ROADMAP.md) and the [December 27 community devlog — A Kingdom Without Limits](devlogs/2026-12-27.md) for the expanded vision. Earlier [Christmas development announcement](devlogs/2026-12-25.md) and [official rebranding announcement](devlogs/2026-12-26.md) remain available.
+Read the [updated master development roadmap](ROADMAP.md), [December 28 devlog — An Honest Day's Work](devlogs/2026-12-28.md) and [December 27 community devlog — A Kingdom Without Limits](devlogs/2026-12-27.md). Earlier [Christmas development announcement](devlogs/2026-12-25.md) and [official rebranding announcement](devlogs/2026-12-26.md) remain available.
 
 See [community contribution guidelines](CONTRIBUTING.md), [release continuity](docs/RELEASES.md) and [licensing and branding notes](docs/LICENSING.md).
 

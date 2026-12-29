@@ -4,7 +4,7 @@ Formerly Crown & Copper. This repository distributes public builds and documents
 
 ## Reporting and feedback
 
-Use the [Official Player QA Form](https://forms.gle/YpqoURytXAsktKRk6) for routine community playtesting. If you use GitHub issues, choose the appropriate issue template and avoid duplicate reports.
+Use the [Official Player QA Form](https://forms.gle/oRmJLt1twFpwsPGs6) for routine community playtesting. If you use GitHub issues, choose the appropriate issue template and avoid duplicate reports.
 
 Include the exact build tag, reproducible steps, expected and observed results, frequency and relevant hardware or settings. Screenshots and logs are optional; remove personal information and credentials before sharing.
 

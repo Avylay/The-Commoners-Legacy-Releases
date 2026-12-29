@@ -2,6 +2,32 @@
 
 This file tracks public The Commoner's Legacy releases, including historical releases published as Crown & Copper. Pre-release builds are intended for community testing and are not considered stable releases.
 
+## [v0.4.5-qa.1](https://github.com/Avylay/The-Commoners-Legacy-Releases/releases/tag/v0.4.5-qa.1) — 2026-12-28 (US Eastern)
+
+**Citizens of Ashwick** — published pre-alpha community QA release.
+
+### Added / expanded
+
+- The King's Justice: offense and case foundations, faction reputation, witness/evidence handling, warrants/wanted state, guard response, surrender/arrest, punishment and rehabilitation.
+- Initial farmer employment: configured jobs, dialogue and manual work offers, agreements, timed objectives, wages, repeatability and persistent employment records.
+- Contextual work objectives and HUD guidance where available; prior ledger and agricultural behavior remain regression targets.
+
+### Changed / stabilized
+
+- Controlled technical rebranding to The Commoner's Legacy; existing history and continuity preserved.
+- Justice integration and persistence/regression verification; farmer dialogue/navigation and employment validation.
+
+### Developer acceptance
+
+- Foundation Readiness 84/84; The King's Justice 8/8 (KJ-08 24/24); RB-01–06 accepted; initial farmer employment 8/8 (persistence 8/8; repeatability 6/6).
+- Developer acceptance is not community QA or independent archive inspection.
+
+### Known scope limits and QA
+
+- Prototype wages do not deduct NPC payroll; offers are manually initiated. Autonomous labor demand/hiring capacity, cancellation and employment-history UI remain future work.
+- SC-01–20 survival, wider professions, adaptive time, dynamic perspective, dynasty and multiplayer remain planned. The full v0.4.5 milestone is not complete.
+- [Full release notes](docs/releases/v0.4.5-qa.1.md) · [New QA form](https://forms.gle/oRmJLt1twFpwsPGs6). Report exact build tag and inaccessible features; back up saves before testing.
+
 ## Project identity update — 2026-12-26
 
 - Crown & Copper is now officially The Commoner's Legacy. The official motto, existing development history, roadmap scope, version sequence and QA policy remain unchanged.
@@ -44,7 +70,7 @@ This file tracks public The Commoner's Legacy releases, including historical rel
 - Survival, expanded employment, advanced justice, dynasty and multiplayer remain planned.
 
 ### Download
-[Windows Community QA archive (RAR)](https://github.com/Avylay/Crown-Copper-Releases/releases/download/v0.4.3-qa.3/v0.4.3-qa.3.rar) · [Development log](devlogs/2026-12-24.md) · [Official Player QA Form](https://forms.gle/YpqoURytXAsktKRk6)
+[Windows Community QA archive (RAR)](https://github.com/Avylay/Crown-Copper-Releases/releases/download/v0.4.3-qa.3/v0.4.3-qa.3.rar) · [Development log](devlogs/2026-12-24.md) · [Official Player QA Form](https://forms.gle/oRmJLt1twFpwsPGs6)
 
 ## [v0.4.3-qa.2](https://github.com/Avylay/Crown-Copper-Releases/releases/tag/v0.4.3-qa.2) — 2026-12-20
 

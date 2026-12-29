@@ -25,4 +25,4 @@ assignees: ""
 
 **Screenshots or logs (optional):**
 
-Remove credentials and personal information before posting. Routine QA can also be submitted via https://forms.gle/YpqoURytXAsktKRk6.
+Remove credentials and personal information before posting. Routine QA can also be submitted via https://forms.gle/oRmJLt1twFpwsPGs6.

@@ -4,7 +4,8 @@
 
 **Design baseline:** December 25, 2026  
 **Branding revision:** December 26, 2026  
-**Design and progress update:** December 27, 2026  
+**Design update:** December 27, 2026  
+**Latest progress and QA release update:** December 28, 2026 (US Eastern)  
 **Revision:** Integrated Unity, Blender and Animation roadmap — developer-approved for publication  
 **Current stage:** Pre-alpha  
 **Release target:** v1.0 — The Commoner's Legacy (date not announced)
@@ -48,13 +49,19 @@ The goal for v1.0 is a coherent, stable, playable kingdom rather than a collecti
 | v0.4.1 — The Criminal Underworld | Implemented; regression testing continues |
 | v0.4.2 — Actions & Consequences | Implemented; regression testing continues |
 | v0.4.3 — Crime, Consequences & Combat | Accepted milestone; community QA open |
-| Current known public build | [v0.4.3-qa.3 — The Daily Lives of Ashwick](https://github.com/Avylay/The-Commoners-Legacy-Releases/releases/tag/v0.4.3-qa.3) |
-| v0.4.4 — The King's Justice | KJ-01–07 developer accepted; 7/8 (87.5% by phase count); KJ-08 integration and stabilization in progress |
+| Current public build | [v0.4.5-qa.1 — Citizens of Ashwick](https://github.com/Avylay/The-Commoners-Legacy-Releases/releases/tag/v0.4.5-qa.1); community QA open |
+| v0.4.4 — The King's Justice | 8/8 developer accepted; KJ-08 24/24 |
+| Controlled technical rebranding | RB-01–06 developer accepted |
+| v0.4.5 — Citizens of Ashwick | Initial farmer employment 8/8 accepted; QA.1 published; SC-01–20 upcoming |
 | Phase 8.1 / Living Menu | Deferred; foundation reported installed, full implementation not accepted |
 
 Historical developer evidence: Phase 7C 24/24, 7D 31/31, 7E 31/31, 7F 48/48 and eight regression suites, Phase 8 30/30; KJ-01 and KJ-02 each 24/24. These are separate historical check groups, not a current live audit or a total project completion measure. The latest public build is not evidence of passing community QA.
 
-**Immediate priority:** R-01 recovery was developer-confirmed complete December 26; Foundation Readiness 84/84 remains accepted. Complete KJ-08 integration and stabilization, verify compilation and regressions, then establish the stable baseline before controlled technical rebranding RB-01–06. No final KJ-08 or new standalone build acceptance is claimed. Preserve existing farming, five plots and exclusive monthly bidding, Copperwind Mill, combat, economy, NPC routines and saves. Audit existing character rigs, assets and clips; continue compatible commoner/guard and marketplace work as appropriate without interrupting justice. No new career implementation before this gate.
+**Immediate priority:** R-01 recovery is developer-confirmed complete; preserve Foundation Readiness 84/84, KJ-01–08 acceptance, RB-01–06 acceptance and all eight initial farmer-employment increments. Begin SC-01 survival foundations after reconciling the Kingdom Clock with existing systems. Preserve farming, five plots, exclusive monthly bidding, Copperwind Mill, combat, economy, NPC routines and saves. QA.1 is publicly available; its archive contents and community outcomes have not been independently verified.
+
+### December 28 employment checkpoint
+
+The accepted prototype supports configured jobs, manual offers, agreements, timed objectives, exact wages, save/load records and daily repeatability, with optional work-hour restrictions. NPC payroll deduction, autonomous labor demand and hiring capacity, cancellation and employment-history UI remain unimplemented. Treat this as a shared employment foundation, not full acceptance of later career or survival phases. See [QA.1 release notes](docs/releases/v0.4.5-qa.1.md) and the [current playtest form](https://forms.gle/oRmJLt1twFpwsPGs6).
 
 ## 3. Integrated version roadmap
 
@@ -62,9 +69,9 @@ Version anchors are retained from the existing public roadmap. Gate labels C0–
 
 | Version / gate | Unity gameplay and systems | Blender assets | Animation | Delivery evidence |
 |---|---|---|---|---|
-| v0.4.4 — The King's Justice (C0) | R-01 complete; KJ-01–07 accepted; KJ-08 active; read-only MRA-01 audit as appropriate | Audit guard/civic props, existing scene and rigs; deliver only required justice kit | Existing movement/combat/audio regression; warning, surrender, escort as KJ requires | Verified backup, compile, navigation, save/load, standalone regression; justice acceptance |
+| v0.4.4 — The King's Justice (C0) | R-01 complete; KJ-01–08 developer accepted; RB-01–06 subsequently accepted | Audit guard/civic props, existing scene and rigs; deliver only required justice kit | Existing movement/combat/audio regression; warning, surrender, escort as KJ requires | Verified backup, compile, navigation, save/load, standalone regression; justice acceptance |
 | Between justice and survival (C1) | MRA-01–06: shared authority, identity, clock, inventory, transactions and migration | Representative import, modular scale/pivot and interaction anchors | One verified rig and interaction contract | No-business save works, no duplicate transactions, existing behavior preserved; early two-client proof before C3 architecture locks, subject to feasibility |
-| v0.4.5 — Citizens of Ashwick (C2) | SCLS initial homeless survival loop; SC-01–10 foundations with minimal SC-06/07 services early; NA-01/02 foundations; AG farmhand | B1: commoner/guard, bedroll, lean-to, fire, food, containers, gathering tools, basic lodging, farm and market kit | A1: eat, drink, rest/outdoor sleep, carry, gather, build basic shelter, voluntary farm work | Earn, spend, eat/drink, rest, camp or rent, save and reload; legitimate work viable |
+| v0.4.5 — Citizens of Ashwick (C2) | Active: initial farmer employment 8/8 accepted; QA.1 published. Planned: SCLS initial homeless survival loop; SC-01–10 foundations with minimal SC-06/07 services early; NA-01/02 foundations; further AG farmhand integration | B1: commoner/guard, bedroll, lean-to, fire, food, containers, gathering tools, basic lodging, farm and market kit | A1: eat, drink, rest/outdoor sleep, carry, gather, build basic shelter, voluntary farm work | Earn, spend, eat/drink, rest, camp or rent, save and reload; legitimate work viable |
 | v0.4.6 — The Kingdom Refined (C2 extension) | Full personal inventory, equipment, property registry, accommodation, persistence and ownership | B1–B2: modular rooms, doors, furniture, clothing, storage | A1–A2: equip, carry/place, door, bed and storage interactions | Clear personal/business inventories; permission and migration checks |
 | v0.5 — Masters of Industry (C3) | AELM farming expansion, CIPS blacksmithing first full craft slice, NRFMS forestry/quarry/mine starter, HSSES first functional tavern, METN local market | B2: staged crops/trees, resource nodes, forge/anvil, workshop, tavern, shop, shared tools and cargo | A2–A3: farm/log/mine, forge, cooking, serving; animal and transport prototypes as needed | Gather → process → sell → consume/use with actual inventory and wages; January/July resource events verified |
 | v0.6.1 — Enterprise & Commercial Property (C4) | METN trade, logistics and finance; AG/CF/FM/HS workforce and management; enterprise ownership | B2–B3: stores, warehouses, carts, wagons, workshop upgrades | A2–A3: stock, deliveries, tools, mentoring and management | Profitable or failing autonomous businesses; contracts, payroll, cargo and ownership integrity |
@@ -121,10 +128,10 @@ Advanced regional/foreign trade, large-scale warfare, sovereign gameplay, dynami
 | SCLS | SC-01–SC-20 | 20 | Approved future; homeless start |
 | NA | NA-01–NA-06 | 6 | Approved direction; original provisional phases |
 | MM | MM-01–MM-09 | 9 | Approved; foundation installed, expansion deferred |
-| KJ | KJ-01–KJ-08 | 8 | Seven accepted; KJ-08 active |
+| KJ | KJ-01–KJ-08 | 8 | All eight developer accepted |
 | Total | | 275 | Not independent engineering tasks or percent completion |
 
-The 216 career entries + 16 MRA entries = 232; adding SC 20, NA 6, MM 9 and KJ 8 gives **275 distinct registered phase IDs across 14 registers**. The earlier 189 count is a partial historical count, not an additional register. Historical v0.4 phases, Blender A01–A10, production waves, PI proposals and legacy PWMC aliases are excluded. This is not a number of unique engineering tasks, assets or clips, nor a percentage of completion. As of December 27, KJ-01–07 are developer accepted; KJ-08 remains active. The 275 count is the original reconciled register, not an updated whole-project denominator. MPD-01–12 and AT-01–12 are cross-system requirement links; DPS-01–14 are additional approved design objectives tracked separately below. No aggregate completion percentage is inferred.
+The 216 career entries + 16 MRA entries = 232; adding SC 20, NA 6, MM 9 and KJ 8 gives **275 distinct registered phase IDs across 14 registers**. The earlier 189 count is a partial historical count, not an additional register. Historical v0.4 phases, Blender A01–A10, production waves, PI proposals and legacy PWMC aliases are excluded. This is not a number of unique engineering tasks, assets or clips, nor a percentage of completion. As of December 28, KJ-01–08 are developer accepted. RB-01–06 and initial farmer employment increments 01–08 are separate accepted programs, not additions to this historical count. Prototype acceptance does not close SC-08, SC-09 or AG-02 automatically. The 275 count is the original reconciled register, not an updated whole-project denominator. MPD-01–12 and AT-01–12 are cross-system requirement links; DPS-01–14 are additional approved design objectives tracked separately below. No aggregate completion percentage is inferred.
 
 ### Approved rule precedence and unresolved decisions
 
@@ -156,7 +163,7 @@ The currency row above is a review issue, not a proposed denomination change. Th
 | KJ-05 | Advanced Guard Response | Developer accepted |
 | KJ-06 | Surrender & Arrest | Developer accepted |
 | KJ-07 | Punishment & Rehabilitation | Developer accepted |
-| KJ-08 | Integration & Stabilization | In progress; final acceptance pending |
+| KJ-08 | Integration & Stabilization | Developer accepted 24/24 |
 
 ### Original NPC Autonomy foundation (provisional phase titles preserved)
 
@@ -774,7 +781,7 @@ Blender: bedroll, lean-to, fire, water container, food, gathering resources and 
 
 ### Survival community playtester QA (not yet run)
 
-Evaluate whether starting homeless feels immersive and fair; whether gathering, shelter construction and outdoor sleeping are understandable; whether food/water and early jobs are accessible; whether survival is engaging rather than tedious; whether saving for rent or a home feels meaningful; whether choosing to remain a camper is viable; whether job loss and financial mistakes have believable recovery routes; whether legitimate careers and charity feel rewarding; whether shared camping permissions are understandable when available; and whether prosperity reduces micromanagement. Submit routine gameplay feedback through https://forms.gle/YpqoURytXAsktKRk6. Major technical acceptance and transaction/security testing remain developer-only.
+Evaluate whether starting homeless feels immersive and fair; whether gathering, shelter construction and outdoor sleeping are understandable; whether food/water and early jobs are accessible; whether survival is engaging rather than tedious; whether saving for rent or a home feels meaningful; whether choosing to remain a camper is viable; whether job loss and financial mistakes have believable recovery routes; whether legitimate careers and charity feel rewarding; whether shared camping permissions are understandable when available; and whether prosperity reduces micromanagement. Submit routine gameplay feedback through https://forms.gle/oRmJLt1twFpwsPGs6. Major technical acceptance and transaction/security testing remain developer-only.
 
 ## 9. Multiplayer-Ready Architecture (MRA)
 
@@ -857,7 +864,7 @@ Illustrative pacing profiles (not final defaults): singleplayer 15, 30, 60 or 12
 
 Approved first-person view with visible character body and close eye-relative left/right over-the-shoulder third-person view in both modes and across careers. Rebindable perspective and shoulder switches, collision/occlusion, shared authoritative reach and combat, accessible camera settings and persisted preferences. No elevated or detached free exploration camera. Physical movement or legitimate elevation is required for new sightlines; switching shoulders cannot bypass cover. Preserve movement, weapon hand, equipment, ongoing actions and work progress during transitions. Multiplayer perspective settings and validated visibility/interaction rules must protect fairness; camera alone is not security.
 
-Prototype settings (including proposed V/C bindings, right shoulder and 0.25-second transitions) are balancing candidates, not fixed launch settings. Audit and prototype before mass production, after the current justice and stable-baseline technical rebranding sequence. DPS is a core pre-1.0 design direction; no specific implementation version is assigned.
+Prototype settings (including proposed V/C bindings, right shoulder and 0.25-second transitions) are balancing candidates, not fixed launch settings. Audit and prototype before mass production, after the now developer-accepted justice and technical rebranding sequence, subject to current milestone dependencies. DPS is a core pre-1.0 design direction; no specific implementation version is assigned.
 
 | ID | Approved development objective |
 |---|---|
@@ -934,7 +941,7 @@ Community QA covers career enjoyment, progression, interaction clarity, difficul
 
 ### Evidence and release workflow
 
-Developer technical acceptance and community playtesting are independent. Major gameplay changes, compilation, migration, security, transaction integrity, rig/asset imports, scene/navmesh, regression, standalone packaging and performance are developer-owned. Community QA covers routine gameplay, progression, fairness, immersion, clarity, accessibility and observed bugs. Use the [official Player QA Form](https://forms.gle/YpqoURytXAsktKRk6); include build tag, reproduction steps, expected/actual behavior and relevant screenshots/logs.
+Developer technical acceptance and community playtesting are independent. Major gameplay changes, compilation, migration, security, transaction integrity, rig/asset imports, scene/navmesh, regression, standalone packaging and performance are developer-owned. Community QA covers routine gameplay, progression, fairness, immersion, clarity, accessibility and observed bugs. Use the [official Player QA Form](https://forms.gle/oRmJLt1twFpwsPGs6); include build tag, reproduction steps, expected/actual behavior and relevant screenshots/logs.
 
 Asset evidence fields: asset ID, owning A phase, linked phases, wave, source/export version, dimensions/pivot, materials, rig, anchors, collider/LOD, variants, license, Unity import and blockers/status. Clip evidence fields: clip ID, linked phases, source/license, rig/avatar, export version, duration/loop/root motion, prop anchors, contacts/events, transitions, cancellation, Unity and multiplayer evidence, blockers/status.
 
@@ -945,9 +952,11 @@ Release workflow: implement → developer acceptance → standalone verification
 Detailed family/age/heir eligibility, population and migration, unified economy and calendar, education and proficiency, world geography, dynamic events, combat/warfare refinement and multiplayer configuration still require specification. Preserve already approved survival (SCLS), resource replenishment, dynasty death rule, authority and military targets. Do not duplicate approved registers or assume unconfirmed combat/physical UI proposals. Resolve currency denominations, exact officer inclusion, active crowd limits, resource/calendar ordering, starting supplies/prices/wages, live rig/grid/asset conventions and network defaults before implementing dependent features.
 
 - [x] R-01 recovery developer-confirmed complete; retain backup and regression evidence.
-- [x] Foundation Readiness accepted (84/84); KJ-01–07 developer accepted.
-- [ ] Complete KJ-08, compilation, integrated regression and standalone verification.
-- [ ] Execute RB-01–06 controlled technical rebranding only after verified stable baseline; retain IDs, compatibility and migration evidence.
+- [x] Foundation Readiness accepted (84/84); KJ-01–08 developer accepted (KJ-08 24/24).
+- [x] RB-01–06 controlled technical rebranding developer accepted; retain IDs, compatibility and migration evidence.
+- [x] Initial farmer employment increments 01–08 accepted (persistence 8/8; repeatability 6/6).
+- [x] QA.1 archive published; community QA remains open.
+- [ ] Reconcile Kingdom Clock and prepare SC-01; no SC phase acceptance inferred.
 - [ ] Audit current asset, rig and clip inventory; prototype approved perspective requirements before bulk asset/animation production.
 - [ ] Audit MRA-01 and establish dependency-safe shared foundations.
 - [ ] Deliver and accept homeless commoner playable slice before larger career expansion.
