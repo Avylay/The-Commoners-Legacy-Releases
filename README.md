@@ -20,7 +20,7 @@ The Commoner's Legacy is an independently developed medieval sandbox RPG and liv
 | Published | December 28, 2026 (US Eastern; December 29 UTC) |
 | Status | Published pre-release |
 
-[Release page](https://github.com/Avylay/The-Commoners-Legacy-Releases/releases/tag/v0.4.5-qa.1) · [Full release notes](docs/releases/v0.4.5-qa.1.md) · [All releases](https://github.com/Avylay/The-Commoners-Legacy-Releases/releases) · [Changelog](CHANGELOG.md) · [Latest development log](devlogs/2026-12-28.md) · [Development roadmap](ROADMAP.md)
+[Release page](https://github.com/Avylay/The-Commoners-Legacy-Releases/releases/tag/v0.4.5-qa.1) · [Full release notes](docs/releases/v0.4.5-qa.1.md) · [All releases](https://github.com/Avylay/The-Commoners-Legacy-Releases/releases) · [Changelog](CHANGELOG.md) · [Latest development log](devlogs/2026-12-30.md) · [Development roadmap](ROADMAP.md)
 
 **[Submit your v0.4.5-qa.1 playtest report](https://forms.gle/oRmJLt1twFpwsPGs6)**
 
@@ -45,7 +45,7 @@ The Commoner's Legacy is an independently developed medieval sandbox RPG and liv
 - Existing farming, Copperwind Mill, land leases, business economy, Tab ledger, NPC routines and combat.
 - Installation, branding and version display, navigation, collision, controls, accessibility and performance.
 
-This is a prototype employment loop, not a complete labor market. Offers are manually initiated, wages do not yet deduct NPC payroll, and autonomous hiring demand, cancellation and employment-history UI remain future work. The broader survival system is upcoming. Developer acceptance is distinct from community QA; mark unavailable actions as unavailable.
+This is a prototype employment loop, not a complete labor market. Offers are manually initiated, wages do not yet deduct NPC payroll, and autonomous hiring demand, cancellation and employment-history UI remain future work. The broader survival system is in internal development; the published QA.1 archive predates the December 29–30 survival and live-clock changes. Developer acceptance is distinct from community QA; mark unavailable actions as unavailable.
 
 Previous builds: [v0.4.3-qa.3 — The Daily Lives of Ashwick](https://github.com/Avylay/The-Commoners-Legacy-Releases/releases/tag/v0.4.3-qa.3) · [v0.4.3-qa.2](https://github.com/Avylay/The-Commoners-Legacy-Releases/releases/tag/v0.4.3-qa.2) · [v0.4.3-qa.1](https://github.com/Avylay/The-Commoners-Legacy-Releases/releases/tag/v0.4.3-qa.1).
 
@@ -85,7 +85,9 @@ Help shape the game by sharing bugs, balancing concerns and suggestions through 
 
 ## Development direction
 
-The developer has accepted **v0.4.4 — The King's Justice (8/8)**, Foundation Readiness (84/84), controlled technical rebranding (6/6) and initial farmer employment (8/8). Development is now in **v0.4.5 — Citizens of Ashwick**, with the Survival & Commoner Life System (SC-01–20) upcoming; SC-01 foundations and clock reconciliation are next. QA.1 is published for community testing, not a completed v0.4.5 milestone.
+The developer has accepted **v0.4.4 — The King's Justice (8/8)**, Foundation Readiness (84/84), controlled technical rebranding (6/6) and initial farmer employment (8/8). Development is now in **v0.4.5 — Citizens of Ashwick**. During the December 29–30 session, SC-01A survival foundations (10/10), SC-01B1 live interface clock (8/8) and SC-01B2 hostile/custody/defeat continuity (12/12) passed developer acceptance. Persistent Food, Water and Rest values now change with the Kingdom Clock; tested gameplay interfaces and encounters no longer provide automatic time-freezing protection. SC-01C1 continuous time package awaits verification; 365-day calendar migration remains planned. SC-01 and the broader survival system are not complete.
+
+**Release policy:** v0.4.5-qa.1 remains the public community build. No further QA build releases or QA branch pushes are planned before v0.5. Documentation updates will continue; new internal changes are not represented as available in QA.1.
 
 ### The future of The Commoner's Legacy
 
@@ -98,11 +100,11 @@ The developer has accepted **v0.4.4 — The King's Justice (8/8)**, Foundation R
 - **Dynasty and legacy:** family, inheritance, succession and generational progression.
 - **Dynamic perspective:** planned first-person gameplay with a visible character body and close, eye-level, left/right over-the-shoulder third-person gameplay.
 - **Adaptive time and living world:** configurable pacing, a 365-day calendar, controlled singleplayer advancement, and ordinary gameplay interfaces that do not automatically pause the world.
-- **Optional multiplayer:** offline standalone singleplayer remains supported in the design; private hosting, community dedicated servers and potential official servers are planned, subject to technical readiness. Singleplayer remains the immediate priority.
+- **Optional multiplayer:** offline standalone singleplayer, player-hosted sessions, private/community dedicated servers and third-party hosting are the approved direction. No mandatory online connection or live-service requirement; closed worlds save and stop, then resume on restart. Official hosting/live-service discussion is deferred. Singleplayer remains the immediate priority.
 
 These are long-term development objectives, not claims that the full systems are available in QA.1 or promises of release dates. Planned command sizes, implementation stages and release assignments remain subject to balancing, performance and technical acceptance.
 
-Read the [updated master development roadmap](ROADMAP.md), [December 28 devlog — An Honest Day's Work](devlogs/2026-12-28.md) and [December 27 community devlog — A Kingdom Without Limits](devlogs/2026-12-27.md). Earlier [Christmas development announcement](devlogs/2026-12-25.md) and [official rebranding announcement](devlogs/2026-12-26.md) remain available.
+Read the [December 29–30 devlog — A Kingdom That Keeps Moving](devlogs/2026-12-30.md), [updated master development roadmap](ROADMAP.md), [December 28 devlog — An Honest Day's Work](devlogs/2026-12-28.md) and [December 27 community devlog — A Kingdom Without Limits](devlogs/2026-12-27.md). Earlier [Christmas development announcement](devlogs/2026-12-25.md) and [official rebranding announcement](devlogs/2026-12-26.md) remain available.
 
 See [community contribution guidelines](CONTRIBUTING.md), [release continuity](docs/RELEASES.md) and [licensing and branding notes](docs/LICENSING.md).
 

@@ -5,7 +5,8 @@
 **Design baseline:** December 25, 2026  
 **Branding revision:** December 26, 2026  
 **Design update:** December 27, 2026  
-**Latest progress and QA release update:** December 28, 2026 (US Eastern)  
+**Latest public QA release:** December 28, 2026 (US Eastern)  
+**Latest internal development update:** December 29–30, 2026 (US Eastern)  
 **Revision:** Integrated Unity, Blender and Animation roadmap — developer-approved for publication  
 **Current stage:** Pre-alpha  
 **Release target:** v1.0 — The Commoner's Legacy (date not announced)
@@ -52,16 +53,34 @@ The goal for v1.0 is a coherent, stable, playable kingdom rather than a collecti
 | Current public build | [v0.4.5-qa.1 — Citizens of Ashwick](https://github.com/Avylay/The-Commoners-Legacy-Releases/releases/tag/v0.4.5-qa.1); community QA open |
 | v0.4.4 — The King's Justice | 8/8 developer accepted; KJ-08 24/24 |
 | Controlled technical rebranding | RB-01–06 developer accepted |
-| v0.4.5 — Citizens of Ashwick | Initial farmer employment 8/8 accepted; QA.1 published; SC-01–20 upcoming |
+| v0.4.5 — Citizens of Ashwick | Initial farmer employment 8/8 accepted; SC-01A, B1 and B2 accepted (30/30 reported checks across three groups); C1 verification pending; QA.1 remains public; SC-01 not complete |
 | Phase 8.1 / Living Menu | Deferred; foundation reported installed, full implementation not accepted |
 
 Historical developer evidence: Phase 7C 24/24, 7D 31/31, 7E 31/31, 7F 48/48 and eight regression suites, Phase 8 30/30; KJ-01 and KJ-02 each 24/24. These are separate historical check groups, not a current live audit or a total project completion measure. The latest public build is not evidence of passing community QA.
 
-**Immediate priority:** R-01 recovery is developer-confirmed complete; preserve Foundation Readiness 84/84, KJ-01–08 acceptance, RB-01–06 acceptance and all eight initial farmer-employment increments. Begin SC-01 survival foundations after reconciling the Kingdom Clock with existing systems. Preserve farming, five plots, exclusive monthly bidding, Copperwind Mill, combat, economy, NPC routines and saves. QA.1 is publicly available; its archive contents and community outcomes have not been independently verified.
+**Immediate priority:** R-01 recovery is developer-confirmed complete; preserve Foundation Readiness 84/84, KJ-01–08 acceptance, RB-01–06 acceptance and all eight initial farmer-employment increments. Continue SC-01 after accepted A/B1/B2 checks; verify SC-01C1 before C2 calendar migration. Preserve existing acceptance and do not infer completion of subsequent SC phases. Preserve farming, five plots, exclusive monthly bidding, Copperwind Mill, combat, economy, NPC routines and saves. QA.1 is publicly available; its archive contents and community outcomes have not been independently verified.
 
 ### December 28 employment checkpoint
 
 The accepted prototype supports configured jobs, manual offers, agreements, timed objectives, exact wages, save/load records and daily repeatability, with optional work-hour restrictions. NPC payroll deduction, autonomous labor demand and hiring capacity, cancellation and employment-history UI remain unimplemented. Treat this as a shared employment foundation, not full acceptance of later career or survival phases. See [QA.1 release notes](docs/releases/v0.4.5-qa.1.md) and the [current playtest form](https://forms.gle/oRmJLt1twFpwsPGs6).
+
+### December 29–30 survival and living-world checkpoint
+
+| Increment | Developer-reported status | Scope |
+|---|---|---|
+| SC-01A | Accepted 10/10 | Persistent Food, Water and Rest; clock-driven depletion, save/load including zero values, preservation of farming/employment and prior UI. No new health, cash, combat or movement penalties. |
+| SC-01B1 | Accepted 8/8 | Live Interface Clock; ordinary tested gameplay interfaces no longer automatically stop progression. |
+| SC-01B2 | Accepted 12/12 | Continuous progression in tested hostile interactions, bandit/civilian attacks, wanted-guard recognition, custody and defeat recovery. Existing surrender/custody controls and legal records preserved; menus provide no immunity. |
+| SC-01C1 | Package prepared; verification pending | Continuous midnight progression and settlement, intended to remove 23:59 stop/manual day advancement. Optional midnight autosave off by default in prepared package. |
+| SC-01C2 | Planned | Migrate existing 360-day calendar to approved 365-day calendar after C1 stability. |
+
+These are three accepted check groups totaling 30/30 reported objectives, not unique automated test counts. SC-01 is still in progress and no entire SC phase is newly closed. The accepted survival foundation does not yet implement full consumption, starvation/dehydration penalties, sleep or homeless-start gameplay.
+
+**Design approvals, separate from implementation:** Physical apprehension and custody (PACS) is approved for implementation: physical restraint, carrying/escort/transport and detention, preserving identities and legal state; replace ordinary arrest/defeat teleportation with physical transitions once implemented and verified. Legacy rescue behavior currently remains. PACS is not accepted. The revised persistence direction is a non-live-service game with offline play and optional hosted worlds that save/stop when closed. Details of final autosave and backup policy remain undecided. Military visual tiers II–V (Professional Soldier/Guard, Guard Sergeant, Knight Captain, Knight Commander) are planning references, not new implemented ranks.
+
+**Prepared supporting work, not accepted gameplay:** crate pickup/set-down prototype package supplied, Unity testing outstanding; door interaction audit/reference animation prepared, playback/retargeting and Unity integration outstanding; farming animation source pack imported into Blender, cleanup/retargeting still required. Crate texture/export and other asset integration remain unverified.
+
+**Distribution:** latest public build remains [v0.4.5-qa.1](https://github.com/Avylay/The-Commoners-Legacy-Releases/releases/tag/v0.4.5-qa.1). No further QA build or QA branch push before v0.5 under the developer's December 30 direction. This is a documentation update, not a new release. See the [session devlog](devlogs/2026-12-30.md).
 
 ## 3. Integrated version roadmap
 
@@ -71,7 +90,7 @@ Version anchors are retained from the existing public roadmap. Gate labels C0–
 |---|---|---|---|---|
 | v0.4.4 — The King's Justice (C0) | R-01 complete; KJ-01–08 developer accepted; RB-01–06 subsequently accepted | Audit guard/civic props, existing scene and rigs; deliver only required justice kit | Existing movement/combat/audio regression; warning, surrender, escort as KJ requires | Verified backup, compile, navigation, save/load, standalone regression; justice acceptance |
 | Between justice and survival (C1) | MRA-01–06: shared authority, identity, clock, inventory, transactions and migration | Representative import, modular scale/pivot and interaction anchors | One verified rig and interaction contract | No-business save works, no duplicate transactions, existing behavior preserved; early two-client proof before C3 architecture locks, subject to feasibility |
-| v0.4.5 — Citizens of Ashwick (C2) | Active: initial farmer employment 8/8 accepted; QA.1 published. Planned: SCLS initial homeless survival loop; SC-01–10 foundations with minimal SC-06/07 services early; NA-01/02 foundations; further AG farmhand integration | B1: commoner/guard, bedroll, lean-to, fire, food, containers, gathering tools, basic lodging, farm and market kit | A1: eat, drink, rest/outdoor sleep, carry, gather, build basic shelter, voluntary farm work | Earn, spend, eat/drink, rest, camp or rent, save and reload; legitimate work viable |
+| v0.4.5 — Citizens of Ashwick (C2) | Active: initial farmer employment 8/8 accepted; SC-01A/B1/B2 accepted; SC-01C1 awaits verification; QA.1 remains public. Planned: SCLS initial homeless survival loop; SC-01–10 foundations with minimal SC-06/07 services early; NA-01/02 foundations; further AG farmhand integration | B1: commoner/guard, bedroll, lean-to, fire, food, containers, gathering tools, basic lodging, farm and market kit | A1: eat, drink, rest/outdoor sleep, carry, gather, build basic shelter, voluntary farm work | Earn, spend, eat/drink, rest, camp or rent, save and reload; legitimate work viable |
 | v0.4.6 — The Kingdom Refined (C2 extension) | Full personal inventory, equipment, property registry, accommodation, persistence and ownership | B1–B2: modular rooms, doors, furniture, clothing, storage | A1–A2: equip, carry/place, door, bed and storage interactions | Clear personal/business inventories; permission and migration checks |
 | v0.5 — Masters of Industry (C3) | AELM farming expansion, CIPS blacksmithing first full craft slice, NRFMS forestry/quarry/mine starter, HSSES first functional tavern, METN local market | B2: staged crops/trees, resource nodes, forge/anvil, workshop, tavern, shop, shared tools and cargo | A2–A3: farm/log/mine, forge, cooking, serving; animal and transport prototypes as needed | Gather → process → sell → consume/use with actual inventory and wages; January/July resource events verified |
 | v0.6.1 — Enterprise & Commercial Property (C4) | METN trade, logistics and finance; AG/CF/FM/HS workforce and management; enterprise ownership | B2–B3: stores, warehouses, carts, wagons, workshop upgrades | A2–A3: stock, deliveries, tools, mentoring and management | Profitable or failing autonomous businesses; contracts, payroll, cargo and ownership integrity |
@@ -125,7 +144,7 @@ Advanced regional/foreign trade, large-scale warfare, sovereign gameplay, dynami
 | HSSES | HS-01–HS-26 | 26 | Approved future; one functioning tavern first |
 | NRFMS | FM-01–FM-28 | 28 | Approved future; one forestry camp/quarry/mine first |
 | MRA | MRA-01–MRA-16 | 16 | Approved cross-cutting |
-| SCLS | SC-01–SC-20 | 20 | Approved future; homeless start |
+| SCLS | SC-01–SC-20 | 20 | SC-01 active, A/B1/B2 accepted; remaining scope planned; homeless start |
 | NA | NA-01–NA-06 | 6 | Approved direction; original provisional phases |
 | MM | MM-01–MM-09 | 9 | Approved; foundation installed, expansion deferred |
 | KJ | KJ-01–KJ-08 | 8 | All eight developer accepted |
@@ -804,7 +823,7 @@ Evaluate whether starting homeless feels immersive and fair; whether gathering, 
 | MRA-15 | Server administration, permissions and security |
 | MRA-16 | Multiplayer performance, balancing and acceptance testing |
 
-MRA-01–06 guide earlier singleplayer work; an early two-client proof is proposed before architecture is locked. Networked acceptance follows actual networking. Approved hosting direction is offline standalone, private hosted sessions, community dedicated servers and optional official kingdoms. No network stack, provider, final server defaults or player cap has been selected. Full v0.8 integration remains conditional on stable foundations and actual testing.
+MRA-01–06 guide earlier singleplayer work; an early two-client proof is proposed before architecture is locked. Networked acceptance follows actual networking. Approved hosting direction is offline standalone, player-hosted sessions, private/community dedicated servers and third-party hosting. Official/live-service hosting discussion is deferred; no mandatory online connection. No network stack, provider, final server defaults or player cap has been selected. Full v0.8 integration remains conditional on stable foundations and actual testing.
 
 ## 10. Living Menu and presentation
 
@@ -816,9 +835,9 @@ The approved menu features Continue, New Game, Load Game, Multiplayer (future), 
 
 ### Multiplayer Kingdom & Society System (MKSS) and Unified Living World
 
-- Standalone offline singleplayer remains a design requirement; private hosted sessions, community dedicated servers and optional official persistent kingdoms form the approved hybrid hosting direction. No mandatory live service, final networking technology, hosting provider or capacity has been chosen.
+- Standalone offline singleplayer remains a design requirement; player-hosted sessions, private/community dedicated servers and third-party hosting form the approved hybrid hosting direction. No mandatory live service or online connection. Official live-service/MMORPG discussion is deferred; final networking technology, provider and capacity remain undecided.
 - Cooperative, competitive and roleplaying settings may coexist. Configurable conflict, economy, government and offline rules; independent world-specific character identities, assets, professions, reputation and dynasties. Real-player participation is voluntary; in-game rank does not grant server administration.
-- A single authoritative calendar governs each kingdom. Multiplayer sleep affects personal energy without unilaterally skipping world time. Server policies may pause when empty, run on a schedule or continuously; final defaults remain open.
+- A single authoritative calendar governs each kingdom. Multiplayer sleep affects personal energy without unilaterally skipping world time. As revised December 29, closed standalone, hosted and dedicated worlds save and stop, then resume when restarted; no requirement for 24/7 simulation. Exact autosave intervals, backup counts and server policies while running remain open.
 - Normal in-game inventory, map, journal, ledger, employee, military and settings interfaces do not automatically pause gameplay in either mode. The separate Living Menu preview cannot change authoritative time, needs, money, damage or saves. Closing standalone singleplayer stops simulation. Manual pause and accessibility policy require specification.
 - Protect safe logout, independent ownership and reconnection; active combat/arrest consequences cannot be evaded by disconnecting. Authorized offline managers and bounded regencies use real resources and permissions. Preserve NPC agency, fair new-player access, economy integrity, long-running histories, migration and recovery. No promise of perpetual compatibility.
 
@@ -956,7 +975,13 @@ Detailed family/age/heir eligibility, population and migration, unified economy 
 - [x] RB-01–06 controlled technical rebranding developer accepted; retain IDs, compatibility and migration evidence.
 - [x] Initial farmer employment increments 01–08 accepted (persistence 8/8; repeatability 6/6).
 - [x] QA.1 archive published; community QA remains open.
-- [ ] Reconcile Kingdom Clock and prepare SC-01; no SC phase acceptance inferred.
+- [x] SC-01A persistent needs foundations 10/10 developer accepted; survival automated groups 7/7 reported passed.
+- [x] SC-01B1 Live Interface Clock 8/8 developer accepted.
+- [x] SC-01B2 hostile/custody/defeat continuity 12/12 developer accepted; survival and justice suites reported 7/7 and 8/8.
+- [ ] Verify SC-01C1 Persistent Time Continuum; C2 365-day migration follows stable C1. Full SC-01 acceptance remains outstanding.
+- [ ] Verify crate pickup/set-down prototype, asset import/retargeting and physical interaction integration before claiming acceptance.
+- [ ] Implement and verify approved physical apprehension/custody design (PACS), preserving justice and survival acceptance.
+- [ ] Keep v0.4.5-qa.1 as public QA build; next QA build/branch push not before v0.5.
 - [ ] Audit current asset, rig and clip inventory; prototype approved perspective requirements before bulk asset/animation production.
 - [ ] Audit MRA-01 and establish dependency-safe shared foundations.
 - [ ] Deliver and accept homeless commoner playable slice before larger career expansion.
